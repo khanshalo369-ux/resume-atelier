@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume Atelier — create an elegant, professional CV in minutes.">
+  <title>Resume Atelier | Luxury CV Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Resume Atelier home"><span class="brand-mark">R</span><span>RESUME <b>ATELIER</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#builder">Builder</a><a href="#templates">Templates</a><a href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#builder">Create your CV <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE ART OF A FIRST IMPRESSION</p>
+        <h1>Your story.<br><em>Your signature.</em></h1>
+        <p class="hero-text">A thoughtful CV opens doors. Create a polished, professional resume that makes your experience impossible to overlook.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#builder">Build my CV <span>→</span></a><a class="text-link" href="#templates">Explore templates</a></div>
+        <div class="hero-note"><span class="note-stars">✦ ✦ ✦</span> Designed for your next chapter</div>
+      </div>
+      <div class="hero-art" aria-label="Preview of a professional resume">
+        <div class="art-glow"></div>
+        <div class="resume-stack stack-back"></div>
+        <article class="resume-paper">
+          <div class="paper-topline"></div>
+          <p class="paper-kicker">CURRICULUM VITAE</p>
+          <h2>Alexandra<br><span>Monroe</span></h2>
+          <p class="paper-role">CREATIVE STRATEGIST</p>
+          <div class="paper-rule"></div>
+          <div class="paper-columns"><div><b>PROFILE</b><i></i><i></i><i class="short"></i><b>EXPERIENCE</b><i></i><i></i><i class="short"></i></div><div><b>CONTACT</b><i></i><i></i><b>EDUCATION</b><i></i><i></i><b>SKILLS</b><i></i><i></i></div></div>
+          <div class="paper-seal">RA</div>
+        </article>
+        <div class="floating-tag"><span>✦</span> Your next chapter starts here</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>INTENTIONAL DESIGN</span><i></i><span>EFFORTLESS EDITING</span><i></i><span>YOUR CAREER, BEAUTIFULLY TOLD</span>
+    </section>
+
+    <section class="builder-section section-pad" id="builder">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+        <h2>Build a CV that feels <em>like you.</em></h2>
+        <p>Fill in your details and watch your professional story take shape in real time.</p>
+      </div>
+      <div class="builder-layout">
+        <form id="cvForm" class="editor-card">
+          <div class="editor-heading"><div><span class="step-label">01 / YOUR DETAILS</span><h3>CV Editor</h3></div><span class="saved-status" id="savedStatus">● Ready</span></div>
+          <div class="form-section">
+            <h4>Personal information</h4>
+            <div class="field-grid">
+              <label>Full name<input id="fullName" type="text" placeholder="e.g. Alexandra Monroe" value="Alexandra Monroe"></label>
+              <label>Professional title<input id="jobTitle" type="text" placeholder="e.g. Marketing Student" value="Creative Strategist"></label>
+              <label>Email address<input id="email" type="email" placeholder="name@example.com" value="alexandra@example.com"></label>
+              <label>Phone number<input id="phone" type="tel" placeholder="+92 300 1234567" value="+92 300 1234567"></label>
+              <label>Location<input id="location" type="text" placeholder="City, Country" value="Islamabad, Pakistan"></label>
+              <label>LinkedIn / Portfolio<input id="website" type="text" placeholder="linkedin.com/in/yourname" value="linkedin.com/in/alexandra"></label>
+            </div>
+            <label class="full-field">Professional summary<textarea id="summary" rows="3" placeholder="Write a short introduction about yourself...">Creative and detail-oriented professional with a passion for thoughtful design, clear communication, and meaningful results. Eager to contribute ideas and grow within a collaborative team.</textarea></label>
+          </div>
+          <div class="form-section">
+            <div class="section-row"><h4>Education</h4><button type="button" class="add-btn" id="addEducation">+ Add education</button></div>
+            <div id="educationFields" class="repeat-list"></div>
+          </div>
+          <div class="form-section">
+            <div class="section-row"><h4>Experience</h4><button type="button" class="add-btn" id="addExperience">+ Add experience</button></div>
+            <div id="experienceFields" class="repeat-list"></div>
+          </div>
+          <div class="form-section">
+            <h4>Skills</h4>
+            <label class="full-field">Separate skills with commas<textarea id="skills" rows="2" placeholder="Communication, Research, HTML, CSS...">Creative thinking, Communication, Project planning, HTML, CSS, Teamwork</textarea></label>
+          </div>
+          <div class="form-section">
+            <h4>Projects & achievements</h4>
+            <label class="full-field">Add your projects<textarea id="projects" rows="3" placeholder="Project name — a short description">Portfolio Website — Designed and developed a responsive personal portfolio using HTML and CSS.</textarea></label>
+          </div>
+          <div class="editor-actions"><button type="button" class="btn btn-outline" id="resetBtn">Reset form</button><button type="button" class="btn btn-dark" id="saveBtn">Save my details ✓</button></div>
+          <p class="privacy-note">Your entries are saved in this browser only. No account or server is required.</p>
+        </form>
+
+        <aside class="preview-column">
+          <div class="preview-toolbar"><div><span class="step-label">02 / LIVE PREVIEW</span><h3>Your resume</h3></div><button class="download-btn" id="downloadBtn">Download PDF ↓</button></div>
+          <div class="template-switcher" id="templateSwitcher" aria-label="Choose resume template">
+            <button type="button" class="template-choice active" data-template="classic">01 Classic</button>
+            <button type="button" class="template-choice" data-template="modern">02 Modern</button>
+            <button type="button" class="template-choice" data-template="minimal">03 Minimal</button>
+          </div>
+          <article class="cv-preview classic" id="cvPreview">
+            <div class="cv-head"><div><p class="cv-label">CURRICULUM VITAE</p><h2 id="previewName">Alexandra Monroe</h2><p id="previewTitle" class="cv-job">Creative Strategist</p></div><div class="cv-contact" id="previewContact"></div></div>
+            <div class="cv-body">
+              <section class="cv-section"><h3>PROFILE</h3><p id="previewSummary"></p></section>
+              <section class="cv-section"><h3>EDUCATION</h3><div id="previewEducation"></div></section>
+              <section class="cv-section"><h3>EXPERIENCE</h3><div id="previewExperience"></div></section>
+              <section class="cv-section"><h3>SKILLS</h3><div id="previewSkills" class="skill-list"></div></section>
+              <section class="cv-section"><h3>PROJECTS & ACHIEVEMENTS</h3><p id="previewProjects"></p></section>
+            </div>
+            <div class="cv-footer">RESUME ATELIER <span>·</span> PROFESSIONAL PROFILE</div>
+          </article>
+          <p class="preview-hint">Tip: Use “Download PDF” and select “Save as PDF” in the print window.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="templates-section section-pad" id="templates">
+      <div class="section-heading centered">
+        <p class="eyebrow">THE COLLECTION</p><h2>Three ways to make an <em>impression.</em></h2><p>Choose a layout that lets your strengths speak clearly.</p>
+      </div>
+      <div class="template-gallery">
+        <button class="gallery-card" data-pick="classic"><div class="mini-cv mini-classic"><div class="mini-line gold"></div><b>YOUR NAME</b><small>PROFESSIONAL TITLE</small><hr><i></i><i></i><i class="half"></i><strong>EXPERIENCE</strong><i></i><i></i></div><span>01 — The Classic <b>↗</b></span></button>
+        <button class="gallery-card" data-pick="modern"><div class="mini-cv mini-modern"><div class="mini-sidebar"></div><div class="mini-content"><b>YOUR NAME</b><small>PROFESSIONAL TITLE</small><hr><strong>PROFILE</strong><i></i><i></i><strong>EXPERIENCE</strong><i></i><i></i></div></div><span>02 — The Modern <b>↗</b></span></button>
+        <button class="gallery-card" data-pick="minimal"><div class="mini-cv mini-minimal"><b>YOUR NAME</b><small>PROFESSIONAL TITLE</small><hr><strong>ABOUT</strong><i></i><i></i><strong>EDUCATION</strong><i></i><i></i></div><span>03 — The Minimal <b>↗</b></span></button>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Good design.<br><em>Better opportunities.</em></h2></div>
+      <p>Resume Atelier is a simple CV-building experience created to help students and professionals present their skills with confidence. Clear structure, considered typography, and an elegant finish — all in one place.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">R</span><span>RESUME <b>ATELIER</b></span></a><p>Make your next move with confidence.</p><span>© <span id="year"></span> Resume Atelier. Crafted with care.</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
